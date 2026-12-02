@@ -146,180 +146,180 @@ playButton.addEventListener('click', () => {
 });
 //Доп задание 1
 
-const arr = [1, 5, 4, 10, 0, 3];
+// const arr = [1, 5, 4, 10, 0, 3];
 
-for (let i = 0; i < arr.length; i++) {
+// for (let i = 0; i < arr.length; i++) {
 
-    console.log(arr[i]);
+//     console.log(arr[i]);
 
-    if (arr[i] === 10) {
-        break;
-    }
-}
-//Доп задание 2
-const arr2 = [1, 5, 4, 10, 0, 3];
-console.log(arr2.indexOf(4));
+//     if (arr[i] === 10) {
+//         break;
+//     }
+// }
+// //Доп задание 2
+// const arr2 = [1, 5, 4, 10, 0, 3];
+// console.log(arr2.indexOf(4));
 
-//Доп задание 3
-const arr3 = [1, 3, 5, 10, 20];
+// //Доп задание 3
+// const arr3 = [1, 3, 5, 10, 20];
 
-console.log(arr3.join(' '));
+// console.log(arr3.join(' '));
 
 //Доп задание 4
 
-const arr4 = [];
+// const arr4 = [];
 
-for (let i = 0; i < 3; i++) {
+// for (let i = 0; i < 3; i++) {
 
-    arr4[i] = [];
+//     arr4[i] = [];
 
-    for (let j = 0; j < 3; j++) {
-        arr4[i][j] = 1;
-    }
+//     for (let j = 0; j < 3; j++) {
+//         arr4[i][j] = 1;
+//     }
 
-}
+// }
 
-console.log(arr4);
+// console.log(arr4);
 
 //Доп задание 5
-const matrix = [1, 1, 1];
+// const matrix = [1, 1, 1];
 
-matrix.push(2, 2, 2);
+// matrix.push(2, 2, 2);
 
-console.log(matrix);
+// console.log(matrix);
 
-//Доп задание 6
-const matrix1 = [9, 8, 7, 'a', 6, 5];
+// //Доп задание 6
+// const matrix1 = [9, 8, 7, 'a', 6, 5];
 
-matrix1.sort();
+// matrix1.sort();
 
-const result = matrix1.filter(item => item !== 'a');
+// const result = matrix1.filter(item => item !== 'a');
 
-console.log(result);
+// console.log(result);
 
 //Доп задание 7
-const numbers = [9, 8, 7, 6, 5];
+// const numbers = [9, 8, 7, 6, 5];
 
-const answer = Number(prompt('Угадай число'));
+// const answer = Number(prompt('Угадай число'));
 
-if (numbers.includes(answer)) {
-    alert('Угадал!');
-} else {
-    alert('Не угадал!');
-}
+// if (numbers.includes(answer)) {
+//     alert('Угадал!');
+// } else {
+//     alert('Не угадал!');
+// }
 
 //Доп задание 8
-const text = 'abcdef';
+// const text = 'abcdef';
 
-const second = text.split('').reverse().join('');
+// const second = text.split('').reverse().join('');
 
-console.log(second);
+// console.log(second);
 
-//Доп задание 9
-const multiArray = [[1, 2, 3], [4, 5, 6]];
+// //Доп задание 9
+// const multiArray = [[1, 2, 3], [4, 5, 6]];
 
-const flatArrayTwo = [...multiArray[0], ...multiArray[1]];
+// const flatArrayTwo = [...multiArray[0], ...multiArray[1]];
 
-console.log(flatArrayTwo);
+// console.log(flatArrayTwo);
 
-//задание 10
-const randomNumbers = [3, 7, 2, 9, 5, 1, 8];
+// //задание 10
+// const randomNumbers = [3, 7, 2, 9, 5, 1, 8];
 
-for (let i = 0; i < randomNumbers.length - 1; i++) {
-    console.log(randomNumbers[i] + randomNumbers[i + 1]);
-}
+// for (let i = 0; i < randomNumbers.length - 1; i++) {
+//     console.log(randomNumbers[i] + randomNumbers[i + 1]);
+// }
 
 //задание 11
-function getSquares(numbersArray) {
-    return numbersArray.map(number => number ** 2);
-}
+// function getSquares(numbersArray) {
+//     return numbersArray.map(number => number ** 2);
+// }
 
-const squaresResult = getSquares([1, 11, 111, 3]);
+// const squaresResult = getSquares([1, 11, 111, 3]);
 
-console.log(squaresResult);
+// console.log(squaresResult);
 
-//задание 12
-function getWordsLength(wordsArray) {
-    return wordsArray.map(word => word.length);
-}
+// //задание 12
+// function getWordsLength(wordsArray) {
+//     return wordsArray.map(word => word.length);
+// }
 
-const wordsLengthResult = getWordsLength(['Ну', 'Например', 'яблоко']);
+// const wordsLengthResult = getWordsLength(['Ну', 'Например', 'яблоко']);
 
-console.log(wordsLengthResult);
+// console.log(wordsLengthResult);
 
-//задание 13
-function getNegativeNumbers(numbersList) {
-    return numbersList.filter(number => number < 0);
-}
+// //задание 13
+// function getNegativeNumbers(numbersList) {
+//     return numbersList.filter(number => number < 0);
+// }
 
-const negativeResult = getNegativeNumbers([5, -3, 8, -10, 2, -7]);
+// const negativeResult = getNegativeNumbers([5, -3, 8, -10, 2, -7]);
 
-console.log(negativeResult);
+// console.log(negativeResult);
 
-//задание 14
-const randomNumbersList = [];
+// //задание 14
+// const randomNumbersList = [];
 
-for (let i = 0; i < 10; i++) {
-    randomNumbersList.push(Math.floor(Math.random() * 11));
-}
+// for (let i = 0; i < 10; i++) {
+//     randomNumbersList.push(Math.floor(Math.random() * 11));
+// }
 
-const evenNumbersList = randomNumbersList.filter(number => number % 2 === 0);
+// const evenNumbersList = randomNumbersList.filter(number => number % 2 === 0);
 
-console.log(randomNumbersList);
-console.log(evenNumbersList);
+// console.log(randomNumbersList);
+// console.log(evenNumbersList);
 
-//задание 15
-const randomNumbersSix = [];
+// //задание 15
+// const randomNumbersSix = [];
 
-for (let i = 0; i < 6; i++) {
-    randomNumbersSix.push(Math.floor(Math.random() * 10) + 1);
-}
+// for (let i = 0; i < 6; i++) {
+//     randomNumbersSix.push(Math.floor(Math.random() * 10) + 1);
+// }
 
-const sumNumbersSix = randomNumbersSix.reduce((sum, number) => sum + number, 0);
+// const sumNumbersSix = randomNumbersSix.reduce((sum, number) => sum + number, 0);
 
-const averageNumbersSix = sumNumbersSix / randomNumbersSix.length;
+// const averageNumbersSix = sumNumbersSix / randomNumbersSix.length;
 
-console.log('Исходный массив:', randomNumbersSix);
-console.log('Среднее арифметическое:', averageNumbersSix);
-
-
+// console.log('Исходный массив:', randomNumbersSix);
+// console.log('Среднее арифметическое:', averageNumbersSix);
 
 
-// Домашка по Math и Date
 
 
-const gameOne = document.querySelector('#game-one_link');
+ // Домашка по Math и Date
 
-const playButtonOne = gameOne.querySelector('.mini-game__button');
 
-playButtonOne.addEventListener('click', () => {
+ const gameOne = document.querySelector('#game-one_link');
 
-    const randomNumber = Math.floor(Math.random() * 100) + 1;
+ const playButtonOne = gameOne.querySelector('.mini-game__button');
 
-    let answer;
+ playButtonOne.addEventListener('click', () => {
 
-    while (Number(answer) !== randomNumber) {
+     const randomNumber = Math.floor(Math.random() * 100) + 1;
 
-        answer = prompt("Угадай число от 1 до 100");
+     let answer;
 
-        if (answer === null) {
-            alert("Игра отменена!");
-            return;
-        }
+     while (Number(answer) !== randomNumber) {
 
-        if (Number(answer) < randomNumber) {
-            alert("Загаданное число БОЛЬШЕ!");
-        }
-        else if (Number(answer) > randomNumber) {
-            alert("Загаданное число МЕНЬШЕ!");
-        }
-        else {
-            alert("Поздравляю! Ты угадал число!");
-        }
+         answer = prompt("Угадай число от 1 до 100");
 
-    }
+         if (answer === null) {
+             alert("Игра отменена!");
+             return;
+         }
 
-});
+         if (Number(answer) < randomNumber) {
+             alert("Загаданное число БОЛЬШЕ!");
+         }
+         else if (Number(answer) > randomNumber) {
+             alert("Загаданное число МЕНЬШЕ!");
+         }
+         else {
+             alert("Поздравляю! Ты угадал число!");
+         }
+
+     }
+
+ });
 
 
 
@@ -406,120 +406,120 @@ playButtonThree.addEventListener('click', () => {
 
 //Доп задание 1
 
-const upperCaseTextFour = 'js'.toUpperCase();
+// const upperCaseTextFour = 'js'.toUpperCase();
 
-console.log(upperCaseTextFour);
+// console.log(upperCaseTextFour);
 
 //Доп задание 2
 
-function filterStringsFive(arrayFive, searchTextFive) {
+// function filterStringsFive(arrayFive, searchTextFive) {
 
-    const resultFive = arrayFive.filter((itemFive) => {
-        return itemFive.toLowerCase().startsWith(searchTextFive.toLowerCase());
-    });
+//     const resultFive = arrayFive.filter((itemFive) => {
+//         return itemFive.toLowerCase().startsWith(searchTextFive.toLowerCase());
+//     });
 
-    return resultFive;
-}
+//     return resultFive;
+// }
 
-const wordsFive = ['JavaScript', 'Java', 'Python', 'JSON', 'JQuery'];
+// const wordsFive = ['JavaScript', 'Java', 'Python', 'JSON', 'JQuery'];
 
-console.log(filterStringsFive(wordsFive, 'ja'));
+// console.log(filterStringsFive(wordsFive, 'ja'));
 
 
 //Доп задание 3
-const numberSix = 32.58884;
-console.log(Math.floor(numberSix));
-console.log(Math.ceil(numberSix));
-console.log(Math.round(numberSix));
+// const numberSix = 32.58884;
+// console.log(Math.floor(numberSix));
+// console.log(Math.ceil(numberSix));
+// console.log(Math.round(numberSix));
 
-//Доп задание 4
+// //Доп задание 4
 
-const numbersSeven = [52, 53, 49, 77, 21, 32];
-console.log(Math.min(...numbersSeven));
-console.log(Math.max(...numbersSeven));
+// const numbersSeven = [52, 53, 49, 77, 21, 32];
+// console.log(Math.min(...numbersSeven));
+// console.log(Math.max(...numbersSeven));
 
-//Доп задание 5
+// //Доп задание 5
 
-function randomNumberEight() {
-    const randomNumberEightValue = Math.floor(Math.random() * 10) + 1;
+// function randomNumberEight() {
+//     const randomNumberEightValue = Math.floor(Math.random() * 10) + 1;
 
-    console.log(randomNumberEightValue);
-}
+//     console.log(randomNumberEightValue);
+// }
 
-randomNumberEight();
+// randomNumberEight();
 
-//Доп задание 6
+// //Доп задание 6
 
-function createRandomArrayNine(numberNine) {
+// function createRandomArrayNine(numberNine) {
 
-    const randomArrayNine = [];
+//     const randomArrayNine = [];
 
-    for (let i = 0; i < numberNine / 2; i++) {
-        const randomValueNine = Math.floor(Math.random() * (numberNine + 1));
+//     for (let i = 0; i < numberNine / 2; i++) {
+//         const randomValueNine = Math.floor(Math.random() * (numberNine + 1));
 
-        randomArrayNine.push(randomValueNine);
-    }
+//         randomArrayNine.push(randomValueNine);
+//     }
 
-    return randomArrayNine;
-}
+//     return randomArrayNine;
+// }
 
-console.log(createRandomArrayNine(10));
+// console.log(createRandomArrayNine(10));
 
-//Доп задание 7
+// //Доп задание 7
 
 
-function randomInRangeTen(minTen, maxTen) {
+// function randomInRangeTen(minTen, maxTen) {
 
-    const randomNumberTen = Math.floor(Math.random() * (maxTen - minTen + 1)) + minTen;
+//     const randomNumberTen = Math.floor(Math.random() * (maxTen - minTen + 1)) + minTen;
 
-    return randomNumberTen;
-}
+//     return randomNumberTen;
+// }
 
-console.log(randomInRangeTen(5, 20));
+// console.log(randomInRangeTen(5, 20));
 
-//Доп задание 8
-const currentDateEleven = new Date();
+// //Доп задание 8
+// const currentDateEleven = new Date();
 
-console.log(currentDateEleven);
+// console.log(currentDateEleven);
 
-//Доп задание 9
-const currentDateTwelve = new Date();
+// //Доп задание 9
+// const currentDateTwelve = new Date();
 
-currentDateTwelve.setDate(currentDateTwelve.getDate() + 73);
+// currentDateTwelve.setDate(currentDateTwelve.getDate() + 73);
 
-console.log(currentDateTwelve);
+// console.log(currentDateTwelve);
 
-//Доп задание 10
+// //Доп задание 10
 
-function formatDateThirteen(dateThirteen) {
+// function formatDateThirteen(dateThirteen) {
 
-    const monthsThirteen = [
-        'января', 'февраля', 'марта', 'апреля',
-        'мая', 'июня', 'июля', 'августа',
-        'сентября', 'октября', 'ноября', 'декабря'
-    ];
+//     const monthsThirteen = [
+//         'января', 'февраля', 'марта', 'апреля',
+//         'мая', 'июня', 'июля', 'августа',
+//         'сентября', 'октября', 'ноября', 'декабря'
+//     ];
 
-    const daysThirteen = [
-        'воскресенье', 'понедельник', 'вторник',
-        'среда', 'четверг', 'пятница', 'суббота'
-    ];
+//     const daysThirteen = [
+//         'воскресенье', 'понедельник', 'вторник',
+//         'среда', 'четверг', 'пятница', 'суббота'
+//     ];
 
-    const dayThirteen = dateThirteen.getDate();
-    const monthThirteen = monthsThirteen[dateThirteen.getMonth()];
-    const yearThirteen = dateThirteen.getFullYear();
-    const weekDayThirteen = daysThirteen[dateThirteen.getDay()];
+//     const dayThirteen = dateThirteen.getDate();
+//     const monthThirteen = monthsThirteen[dateThirteen.getMonth()];
+//     const yearThirteen = dateThirteen.getFullYear();
+//     const weekDayThirteen = daysThirteen[dateThirteen.getDay()];
 
-    const hoursThirteen = String(dateThirteen.getHours()).padStart(2, '0');
-    const minutesThirteen = String(dateThirteen.getMinutes()).padStart(2, '0');
-    const secondsThirteen = String(dateThirteen.getSeconds()).padStart(2, '0');
+//     const hoursThirteen = String(dateThirteen.getHours()).padStart(2, '0');
+//     const minutesThirteen = String(dateThirteen.getMinutes()).padStart(2, '0');
+//     const secondsThirteen = String(dateThirteen.getSeconds()).padStart(2, '0');
 
-    return `Дата: ${dayThirteen} ${monthThirteen} ${yearThirteen} — это ${weekDayThirteen}.
-Время: ${hoursThirteen}:${minutesThirteen}:${secondsThirteen}`;
-}
+//     return `Дата: ${dayThirteen} ${monthThirteen} ${yearThirteen} — это ${weekDayThirteen}.
+// Время: ${hoursThirteen}:${minutesThirteen}:${secondsThirteen}`;
+// }
 
-const currentDateThirteen = new Date();
+// const currentDateThirteen = new Date();
 
-console.log(formatDateThirteen(currentDateThirteen));
+// console.log(formatDateThirteen(currentDateThirteen));
 
 
 
@@ -570,96 +570,119 @@ playButtonFour.addEventListener('click', () => {
 
 //Доп задание 1
 
-const people = [
-   { name: 'Глеб', age: 29 },
-   { name: 'Анна', age: 17 },
-   { name: 'Олег', age: 7 },
-   { name: 'Оксана', age: 47 }
-];
+// const people = [
+//    { name: 'Глеб', age: 29 },
+//    { name: 'Анна', age: 17 },
+//    { name: 'Олег', age: 7 },
+//    { name: 'Оксана', age: 47 }
+// ];
 
-console.log(people.sort((a, b) => a.age - b.age));
-
-
-
-//Доп задание 2
+// console.log(people.sort((a, b) => a.age - b.age));
 
 
-function isPositiveSecond(numberSecond) {
-    return numberSecond > 0;
-}
 
-function isMaleSecond(personSecond) {
-    return personSecond.gender === 'male';
-}
+// //Доп задание 2
 
-function filterSecond(arraySecond, ruleFunctionSecond) {
 
-    const resultSecond = [];
+// function isPositiveSecond(numberSecond) {
+//     return numberSecond > 0;
+// }
 
-    for (let i = 0; i < arraySecond.length; i++) {
+// function isMaleSecond(personSecond) {
+//     return personSecond.gender === 'male';
+// }
 
-        if (ruleFunctionSecond(arraySecond[i])) {
-            resultSecond.push(arraySecond[i]);
-        }
+// function filterSecond(arraySecond, ruleFunctionSecond) {
 
-    }
+//     const resultSecond = [];
 
-    return resultSecond;
-}
+//     for (let i = 0; i < arraySecond.length; i++) {
 
-console.log(filterSecond([3, -4, 1, 9], isPositiveSecond));
+//         if (ruleFunctionSecond(arraySecond[i])) {
+//             resultSecond.push(arraySecond[i]);
+//         }
 
-const peopleSecond = [
-    { name: 'Глеб', gender: 'male' },
-    { name: 'Анна', gender: 'female' },
-    { name: 'Олег', gender: 'male' },
-    { name: 'Оксана', gender: 'female' }
-];
+//     }
 
-console.log(filterSecond(peopleSecond, isMaleSecond));
+//     return resultSecond;
+// }
+
+// console.log(filterSecond([3, -4, 1, 9], isPositiveSecond));
+
+// const peopleSecond = [
+//     { name: 'Глеб', gender: 'male' },
+//     { name: 'Анна', gender: 'female' },
+//     { name: 'Олег', gender: 'male' },
+//     { name: 'Оксана', gender: 'female' }
+// ];
+
+// console.log(filterSecond(peopleSecond, isMaleSecond));
 
 //Доп задание 3
 
 
-const interval = setInterval(() => {
-    console.log(new Date());
-}, 3000);
+// const interval = setInterval(() => {
+//     console.log(new Date());
+// }, 3000);
 
-setTimeout(() => {
-    clearInterval(interval);
-    console.log('30 секунд прошло');
-}, 30000);
+// setTimeout(() => {
+//     clearInterval(interval);
+//     console.log('30 секунд прошло');
+// }, 30000);
 
-//Доп задание 4
+// //Доп задание 4
 
 
-function delayForSecond(callback) {
-    setTimeout(callback, 1000);
-}
+// function delayForSecond(callback) {
+//     setTimeout(callback, 1000);
+// }
 
-delayForSecond(function () {
-    console.log('Привет, Глеб!');
-});
+// delayForSecond(function () {
+//     console.log('Привет, Глеб!');
+// });
 
 
 //Доп задание 5
 
 // Функция delayForSecond через 1 секунду пишет в консоль 
 // «Прошла одна секунда», а затем вызывает переданный колбэк
-function delayForSecond(cb) {
-    setTimeout(() => {
-        console.log('Прошла одна секунда');
-        if(cb) {  cb(); }
-    }, 1000)
-}
+// function delayForSecond(cb) {
+//     setTimeout(() => {
+//         console.log('Прошла одна секунда');
+//         if(cb) {  cb(); }
+//     }, 1000)
+// }
 
-// Функция sayHi выводит в консоль приветствие для указанного имени
-function sayHi (name) {
-    console.log(`Привет, ${name}!`);
-}
+// // Функция sayHi выводит в консоль приветствие для указанного имени
+// function sayHi (name) {
+//     console.log(`Привет, ${name}!`);
+// }
 
-// Код выше менять нельзя
+// // Код выше менять нельзя
 
-// Нужно изменить код ниже:
-delayForSecond(() => sayHi('Глеб'))
+// // Нужно изменить код ниже:
+// delayForSecond(() => sayHi('Глеб'))
+
+
+const gameSix = document.querySelector('.mini-game-six');
+const playButtonSix = gameSix.querySelector('.mini-game__button');
+
+playButtonSix.addEventListener('click', () => {
+    const colorButtonSix = document.createElement('button');
+
+    colorButtonSix.textContent = 'Изменить цвет';
+    colorButtonSix.classList.add('mini-game__button');
+
+    gameSix.querySelector('.mini-game-six-text').appendChild(colorButtonSix);
+
+    playButtonSix.remove();
+
+    colorButtonSix.addEventListener('click', () => {
+        const redSix = Math.floor(Math.random() * 256);
+        const greenSix = Math.floor(Math.random() * 256);
+        const blueSix = Math.floor(Math.random() * 256);
+
+        document.querySelector('.mini-game').style.backgroundColor = `rgb(${redSix}, ${greenSix}, ${blueSix})`;
+    });
+});
 
